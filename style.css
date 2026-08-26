@@ -1,0 +1,51 @@
+.background-color {
+  background-color: #e8f5e9;
+}
+.lead {
+  text-transform: capitalize;
+}
+
+#title {
+  font-size: xx-large;
+  font-weight: 200;
+  font-family: "Libre Baskerville", serif;
+}
+
+h1 {
+  font-family: "Libre Baskerville", serif;
+  font-weight: bold;
+}
+h2#title {
+  color: #1b5e20;
+}
+p.lead.mt-5 {
+  color: #3c6c3e;
+}
+h2 {
+  font-family: "Libre Baskerville", serif;
+  font-weight: bolder;
+  color: #1b5e20;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+.img-fluid {
+  opacity: 0.4;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+  text-transform: capitalize;
+}
+.text-body {
+  --bs-text-opacity: 1;
+  color: #5dca97 !important;
+}
+h2.pb-2.border-bottom,
+h2.pb-4.border-bottom {
+  color: #198754;
+}
